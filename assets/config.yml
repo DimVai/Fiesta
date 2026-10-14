@@ -96,7 +96,6 @@ services:
         subtitle: "Docker Management"
         tag: "server"
         target: "_blank"
-        type: "Portainer"
         apikey: "ptr_PVSx9Eo98DKB5luvWeBYpsZiYNsZd64xnX/VBENUS6k="
       - name: "FileBrowser"
         url: "http://192.168.2.100:56000/files/"
@@ -166,17 +165,20 @@ services:
     icon: "fas fa-screwdriver-wrench"
     items:
       - name: "Router"
+        # type: Ping
+        # method: "get"
         url: "http://192.168.2.1/"    
-        logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAaVBMVEXmAAD////lAADnDg79+Pj3zMz53Nz65eXmFRToOTn2wsL51dX99fXpRUX0srL0tbXvg4PoNDTqUlLwlpbzrKz88PDvi4vpTEvypqXrYmLnHBzoQUD1vb3oLi776+rnKSntdHTxnp7saWh6FXICAAABpklEQVRIie2W2XaCMBCG4ZcIGBZFi9alVN//IQviJJGZpOpVe45z5Qn5nH0m0Sx6Ud7gvwBxk+dAoGwrpbWq262PFUDkVRIbSepcRBmIXBko3X3usUz1QUCnIHYGO5a9j6ev4eeGk1NwTpjqhssn0p2FweyDuO+rDqTG1S4EgrjiNHJLJ0iZHwTZWewnB1dr4QNxpjuUAMSuVPCAK7qxpBvZHRiXMgjK39z+My7KATVE0ChsXLdxcPzcSiA2XOH4obYlAQmkVLTTKsHCkBKY08dppnvS1HzDQZPrgpcl1gSuwUFyUQud0BFYCyA5ogQQBf9XA+oQSCmZB0DJVKk2mKlCcKxGyVQKTrwSQMqHFBzTemeusgmkwxYAtxXHQAHYkuMqafDIJWedjJt70s4BschtW/Ud65JOjYttZZMVDzOAUMy0OfU0suNKn+nLuHP2Z+fQMzqcYTVIoupqkbonG9+wup+GTPzj0U0Jl9BAdlcA44IrwG/tb0tnGiE5LiIYYaWm2EOLNbqu8sJSSV0KmPfxcBgfD1VbPvF4uLGvPFcekTf4l8AfVv8OxMH1yN8AAAAASUVORK5CYII="
+        logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ZTE-logo.svg/500px-ZTE-logo.svg.png"
         subtitle: "Home Router"
         tag: "device"
         target: "_blank"
-        title: "Network Status"
+        title: "Router"
         content: "hello"
       - name: "Network Monitor"
         # type: Ping
         # url: "http://dim-cloud:5600/"
-        url: "https://dim-cloud:5443/"        
+        # url: "https://dim-cloud:5443/"   
+        url: "http://vainanidis.ddns.net:56999/"     
         logo: "https://assets.dryicons.com/uploads/icon/svg/11258/1bcb293f-8695-423a-a7f2-6239f23794b5.svg"
         subtitle: "Check for internet"
         tag: "server"
@@ -188,6 +190,7 @@ services:
         # mapping:
           # subtitle: 'status'       
       - name: "Fast.com"
+        # type: Ping
         logo: "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/6503433/Screen_Shot_2016-05-18_at_10.42.31_AM.0.png?quality=90&strip=all&crop=19.275362318841,0,61.449275362319,100"
         subtitle: "Network Speed Test"
         tag: "service"
@@ -257,7 +260,7 @@ services:
     icon: "fas fa-globe"
     items:
       - name: "ChatGPT"
-        logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/2048px-ChatGPT_logo.svg.png"
+        logo: "https://chatgpt.com/favicon.ico"
         url: "https://chat.openai.com/"
         tag: "application"
         target: "_blank"        
@@ -343,7 +346,6 @@ services:
         subtitle: "Docker Management"
         tag: "server"
         target: "_blank"
-        type: "Portainer"
         apikey: "ptr_PVSx9Eo98DKB5luvWeBYpsZiYNsZd64xnX/VBENUS6k="
       - name: "Transmission"
         url: "http://vainanidis.ddns.net:56888/transmission/web/"
