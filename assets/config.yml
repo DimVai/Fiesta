@@ -60,10 +60,10 @@ links:
     icon: "fab fa-github"
     url: "https://github.com/bastienwirtz/homer"
     target: "_blank" # optional html a tag target attribute
-  - name: "Pause Network Monitoring"
-    icon: "fas fa-eye-slash"
-    url: "http://192.168.2.100:5600/pause"
-    target: "_blank" # optional html a tag target attribute
+  # - name: "Pause Network Monitoring"
+  #   icon: "fas fa-eye-slash"
+  #   url: "http://192.168.2.100:5600/pause"
+  #   target: "_blank" # optional html a tag target attribute
   # - name: "Refresh"
   #   icon: "fa fa-refresh"
   #   url: "javascript:window.location.href=window.location.href"
@@ -249,10 +249,10 @@ services:
       #   logo: "https://cdn.iconscout.com/icon/free/png-256/free-toggl-3521845-2945262.png?f=webp"
       #   tag: "application"
       #   target: "_blank"  
-      - name: "Clockify"
-        subtitle: "Clockify.com"
-        url: "https://app.clockify.me/tracker"
-        logo: "https://play-lh.googleusercontent.com/C-K5UKRddgrCjKne5DsBBXVfp7B1AqJcZwTt5eJt4_b4Hl5rt3tJqNarf6X-5K2pLw"
+      - name: "Headspace"
+        subtitle: "Meditation"
+        url: "https://my.headspace.com/modes/meditate"
+        logo: "https://upload.wikimedia.org/wikipedia/commons/d/d2/Headspace-logo.jpg"
         tag: "application"
         target: "_blank"    
 
@@ -260,7 +260,7 @@ services:
     icon: "fas fa-globe"
     items:
       - name: "ChatGPT"
-        logo: "https://chatgpt.com/favicon.ico"
+        logo: "https://upload.wikimedia.org/wikipedia/commons/4/46/ChatGPT_Search_logo_Black_Square_-_rounded_corners.svg"
         url: "https://chat.openai.com/"
         tag: "application"
         target: "_blank"        
